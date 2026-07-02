@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>胡钊阳 Zhaoyang Hu — 个人主页</title>
+<meta name="description" content="胡钊阳（Zhaoyang Hu）的个人主页：清华大学物理系本科生。简介、教育经历与奖项。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231C1C1C'/%3E%3Ctext x='32' y='46' font-size='34' text-anchor='middle' fill='%23ffffff' font-family='Songti SC,SimSun,serif'%3E胡%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=Noto+Serif+SC:wght@600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF;
+  --ink:#1C1C1C;
+  --muted:#6E6E6A;
+  --rule:#E3E3DE;
+  --accent:#1A4B8C;
+  --display:'EB Garamond',Georgia,serif;
+  --serif-sc:'Noto Serif SC','Source Han Serif SC','Songti SC',SimSun,serif;
+  --sans:'Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.9;
+}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:#123763}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.page{
+  max-width:780px;
+  margin:0 auto;
+  padding:56px 28px 64px;
+}
+@media (prefers-reduced-motion: no-preference){
+  .page{animation:fade .5s ease both}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+}
+
+/* ===== 页眉：公文式双细线 ===== */
+header{
+  border-top:3px solid var(--ink);
+  position:relative;
+  padding-top:44px;
+}
+header::before{
+  content:"";
+  position:absolute;top:6px;left:0;right:0;
+  height:1px;background:var(--ink);
+}
+.name{
+  font-family:var(--serif-sc);
+  font-weight:600;
+  font-size:clamp(2.1rem, 6vw, 2.9rem);
+  letter-spacing:.06em;
+  line-height:1.25;
+}
+.name-en{
+  font-family:var(--display);
+  font-weight:500;
+  font-size:.55em;
+  letter-spacing:.02em;
+  color:var(--muted);
+  margin-left:16px;
+}
+.sub-cn{margin-top:12px;font-size:15.5px}
+.sub-en{
+  margin-top:4px;
+  font-size:11.5px;
+  letter-spacing:.2em;
+  color:var(--muted);
+  text-transform:uppercase;
+}
+
+/* ===== 简介 ===== */
+.about{
+  margin-top:50px;
+  display:grid;
+  grid-template-columns:150px 1fr;
+  gap:40px;
+  align-items:start;
+}
+.portrait{
+  width:150px;height:150px;
+  object-fit:cover;
+  border:1px solid var(--rule);
+  border-radius:3px;
+  display:block;
+}
+h2{
+  font-family:var(--serif-sc);
+  font-weight:600;
+  font-size:20px;
+  letter-spacing:.06em;
+  margin-bottom:18px;
+}
+.bio p + p{margin-top:12px}
+.contact-line{
+  margin-top:22px;
+  padding-top:18px;
+  border-top:1px solid var(--rule);
+  font-size:15px;
+  color:var(--muted);
+}
+.contact-line span{white-space:nowrap;display:inline-block;margin-right:22px}
+
+/* ===== 通用板块与条目列表 ===== */
+.sec{
+  margin-top:54px;
+  padding-top:42px;
+  border-top:1px solid var(--rule);
+}
+.rows{list-style:none}
+.rows li{
+  display:grid;
+  grid-template-columns:var(--datew,110px) 1fr;
+  gap:22px;
+  padding:7px 0;
+}
+.row-date{
+  color:var(--muted);
+  font-size:14.5px;
+  font-variant-numeric:tabular-nums;
+  white-space:nowrap;
+  padding-top:2px;
+}
+.row-title{font-weight:500}
+.row-sub{
+  margin-top:4px;
+  font-size:14.5px;
+  color:var(--muted);
+}
+.row-sub p + p{margin-top:2px}
+
+/* ===== 页脚 ===== */
+footer{
+  margin-top:64px;
+  padding-top:22px;
+  border-top:1px solid var(--rule);
+  display:flex;
+  justify-content:space-between;
+  gap:14px;
+  flex-wrap:wrap;
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* ===== 响应式 ===== */
+@media (max-width:620px){
+  .page{padding:40px 22px 52px}
+  header{padding-top:34px}
+  .name-en{display:block;margin-left:2px;margin-top:6px;font-size:.5em}
+  .about{grid-template-columns:1fr;gap:26px;margin-top:40px}
+  .portrait{width:120px;height:120px}
+  .sec{margin-top:44px;padding-top:34px}
+  .rows li{grid-template-columns:1fr;gap:2px;padding:10px 0}
+  .contact-line span{display:block;margin-right:0}
+}
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <header>
+    <h1 class="name">胡钊阳<span class="name-en">Zhaoyang Hu</span></h1>
+    <p class="sub-cn">清华大学 物理系 · 本科生（2025 级）</p>
+    <p class="sub-en">Department of Physics · Tsinghua University</p>
+  </header>
+
+  <main>
+
+    <section class="about" aria-label="简介">
+      <img class="portrait" src="photo.jpg" alt="胡钊阳">
+      <div>
+        <h2>简介</h2>
+        <div class="bio">
+          <p>我是胡钊阳，清华大学物理系 2025 级本科生。</p>
+        </div>
+        <p class="contact-line">
+          <span>邮箱：<a href="mailto:zhaoyanghu2008@outlook.com">zhaoyanghu2008@outlook.com</a></span>
+          <span>GitHub：<a href="https://github.com/zhaoyanghu2008" target="_blank" rel="noopener">zhaoyanghu2008</a></span>
+        </p>
+      </div>
+    </section>
+
+    <section class="sec" aria-label="教育经历" style="--datew:158px">
+      <h2>教育经历</h2>
+      <ul class="rows">
+        <li>
+          <span class="row-date">2025.09 – 2029.07</span>
+          <div>
+            <p class="row-title">清华大学 · 物理学本科　<span style="color:var(--muted);font-weight:400">北京</span></p>
+            <div class="row-sub">
+              <p>专业课 GPA 4.00 / 4.00，大一年级修读包括广义相对论与规范场论在内的研究生课程。</p>
+              <p>高等微积分、线性代数、概率论等数学课程成绩均为 4.0。</p>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="sec" aria-label="奖项与荣誉">
+      <h2>奖项与荣誉</h2>
+      <ul class="rows">
+        <li>
+          <span class="row-date">2024</span>
+          <span>入选清华大学物理系 2025 年"攀登计划"，高二提前入学</span>
+        </li>
+        <li>
+          <span class="row-date">2024</span>
+          <span>第 41 届全国中学生物理竞赛决赛<b>金牌</b>（高二）</span>
+        </li>
+        <li>
+          <span class="row-date">2023</span>
+          <span>第 40 届全国中学生物理竞赛决赛<b>金牌</b>（高一）</span>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>© <span id="year">2026</span> 胡钊阳 Zhaoyang Hu</span>
+    <span>最近更新：2026 年 7 月</span>
+  </footer>
+
+</div>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
